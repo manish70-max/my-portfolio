@@ -13,7 +13,15 @@ const Hero = () => {
 </p> 
       <div className="hero-action">
         <div className="hero-connect"><AnchorLink className='anchor-link' offset={50} href='#contact'>Connect with me</AnchorLink></div>
-        <div className="hero-resume">My resume</div>
+      
+        <div className="">  <a className="hero-resume"
+        href="/manish-cv.pdf"
+       target="_blank"
+       rel="noopener noreferrer"
+       className="hero-resume"
+  >
+    My Resume
+  </a></div> 
       </div>
     </div>
   )
